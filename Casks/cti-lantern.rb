@@ -1,6 +1,6 @@
 cask "cti-lantern" do
-  version "0.5.13"
-  sha256 "ce04e34f95590b3e0c174e0d3f93751cb5bd15527b241ae70ddcae210f894195"
+  version "0.5.14"
+  sha256 "f584527d8325d0458771aea362558c57d9aecbcc86a041f923936d2c3aff6873"
 
   url "https://github.com/nextlevel-co/cti-lantern-releases/releases/download/v#{version}/CTILantern-#{version}.zip"
   name "CTI Lantern"
