@@ -1,6 +1,6 @@
 cask "remote-agent" do
-  version "0.7.0"
-  sha256 "d765e1e4bdc27fe42f39652a64e28f2557202e8579a0afc1135ee919fde6f843"
+  version "0.7.1"
+  sha256 "e1078dd98cbded4d8f0d99d62798d4ff3335dcb2a6f993bdd999fc1c12c8f7b9"
 
   url "https://github.com/nextlevel-co/remote-agent-releases/releases/download/v#{version}/RemoteAgent-#{version}.zip"
   name "Remote Agent"
